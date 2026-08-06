@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo de Checkout Embebido</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+
+  <div class="checkout-card">
+    <header class="card-header">
+      <h2>Resumen del Pedido</h2>
+      <p class="product-title">Curso Académico de Desarrollo Web</p>
+      <div class="price-tag">$500.00 MXN</div>
+    </header>
+
+    <form id="payment-form">
+      
+      <div id="payment-element">
+      </div>
+
+      <button id="submit-button" type="submit">
+        <span id="button-text">Pagar $500.00 MXN</span>
+        <span id="spinner" class="spinner hidden"></span>
+      </button>
+
+      <div id="payment-message" class="message-box hidden"></div>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
